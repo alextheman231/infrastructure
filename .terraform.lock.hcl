@@ -23,6 +23,7 @@ provider "registry.terraform.io/hashicorp/aws" {
   version     = "6.74.0"
   constraints = ">= 6.51.0"
   hashes = [
+    "h1:GGkXKbt7+sXkQXj3O1PUmnYW+/9N94EXSLcN1DqD/Uk=",
     "h1:GX7SKlV247NJ8PMuI3qvO//dcXb6UZYTXxJhLB4Yx/g=",
     "zh:0195ddb9287fe55c791d473cb8f9d4a14652d3f355790ad8ad52d76636b21b3d",
     "zh:03b01f71035a843b1e7c9b487be345a9b13cf2bd48d859ba0eb33690158b6ad5",
@@ -115,6 +116,7 @@ provider "registry.terraform.io/jianyuan/sentry" {
   constraints = ">= 0.14.3"
   hashes = [
     "h1:8rOUvczTFlMQh+W9MpOvealSdqwE9Ht/KboAR9F2Cy0=",
+    "h1:N9oyT1tyXMKNl475ybbqixV2wt6TIrrtIkk9XcIRl44=",
     "zh:0dde99e7b343fa01f8eefc378171fb8621bedb20f59157d6cc8e3d46c738105f",
     "zh:333eba29fd37243d098cdb5a484873da0ea885ce60dbdc3fd4b2379dbf0a0b5d",
     "zh:565eef4506e7c3bd5f29ae9bf6ff0d3efc98783fab8ccb6897b14733e2a856c8",
