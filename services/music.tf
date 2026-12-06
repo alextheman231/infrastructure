@@ -4,7 +4,6 @@ module "music_repository" {
   name               = "music"
   description        = "My music projects."
   visibility         = "public"
-  admin_team_id      = module.github_organisation.admin_team_id
   required_ci_checks = local.check_list.base
   labels = {
     "breaking change" = {
@@ -41,8 +40,7 @@ module "music_repository" {
 module "music_repository_dev" {
   source = "../modules/github/repository"
 
-  name          = "music-dev"
-  description   = "My WIP music projects."
-  visibility    = "private"
-  admin_team_id = module.github_organisation.admin_team_id
+  name        = "music-dev"
+  description = "My WIP music projects."
+  visibility  = "private"
 }

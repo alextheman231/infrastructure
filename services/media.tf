@@ -9,6 +9,5 @@ module "media_repository" {
       check
       if check != local.check_name.pyproject_lint_ci
   ], [local.check_name.media.ci])
-  admin_team_id = module.github_organisation.admin_team_id
-  labels        = local.labels.standard
+  labels = local.labels.standard
 }

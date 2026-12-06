@@ -4,7 +4,6 @@ module "repository" {
   description        = "My mainline blog site project, allowing users to write blogs, share them, and track revision history."
   visibility         = "public"
   required_ci_checks = var.required_ci_checks
-  admin_team_id      = var.admin_team_id
   variables = {
     AWS_ROLE_ARN              = module.deployment_role.role_arn
     AWS_CLUSTER_NAME          = module.ecs_cluster.cluster_name
