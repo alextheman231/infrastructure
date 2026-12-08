@@ -44,7 +44,7 @@ module "ecs_cluster" {
     },
     migrate = {
       is_long_running = false
-      command         = ["pnpm", "--dir", "apps/back-end", "run", "migrate-db"]
+      command         = ["pnpm", "--dir", "apps/back-end", "run", "migrate-db-prod"]
     }
   }
   region             = var.aws_region
