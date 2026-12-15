@@ -36,12 +36,12 @@
   "packageManager": "pnpm@12.29.0+sha512.deae9ae2928a517c74b622f46829a861265c024d8a26f0900d551a894f026951b8c3a8bfa09cccda152d354adae29fdea33667f67ad6b19c079450a5239a2871",
   "devDependencies": {
     "@alextheman/configs": "1.5.4",
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "alex-c-line": "2.19.1",
     "dotenv-cli": "11.1.0",
     "husky": "9.1.7",
-    "oxfmt": "0.81.0",
-    "tsdown": "0.23.8",
+    "oxfmt": "0.82.0",
+    "tsdown": "0.23.10",
     "typescript": "7.0.2"
   }
 }
