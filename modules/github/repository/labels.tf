@@ -62,7 +62,7 @@ resource "github_issue_label" "critical_priority" {
 }
 
 resource "github_issue_label" "default" {
-  for_each = var.labels
+  for_each = !var.archived ? var.labels : {}
 
   repository  = github_repository.default.name
   name        = each.key
