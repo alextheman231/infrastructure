@@ -115,6 +115,7 @@ provider "registry.terraform.io/jianyuan/sentry" {
   version     = "0.19.0"
   constraints = ">= 0.14.3"
   hashes = [
+    "h1:53IpRLsJWrYqN65NHBlSPsbXDbluN++VC3LNXsn3984=",
     "h1:I+yc7KQksMx9Y6ShJCYeCd4NfxCSNL0OOEUxAhUun0k=",
     "zh:0dde99e7b343fa01f8eefc378171fb8621bedb20f59157d6cc8e3d46c738105f",
     "zh:0e11950f838868ab05c134ee137335c6cd5872717dd739526136ea7ba9cd8823",
