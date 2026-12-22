@@ -13,6 +13,7 @@ module "eslint_plugin_repository" {
   name               = "eslint-plugin"
   description        = "A package to provide custom ESLint rules and configs."
   visibility         = "public"
+  archived           = true
   required_ci_checks = local.check_list.package
   labels             = merge(local.labels.standard, local.labels.package)
 }
